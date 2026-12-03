@@ -30,7 +30,7 @@ All copy lives in this one file (about 220 lines). Components read from it; neve
 
 ## Rules for content
 - Never invent stats, testimonials, certifications, addresses or client names. Leave `TODO(client)` and add the item to `docs/client-checklist.md`.
-- US English and US formats: "Orthopedics", "(213) 832-7088".
+- US English and US formats: "Orthopedics", "(645) 465-0111".
 - One primary CTA label site-wide: "Book a free practice review". Header uses "Get in touch".
 - Never say "HIPAA certified". Say "HIPAA-compliant processes"; "we sign a BAA" only once the client confirms it.
 - Unconfirmed claims (BAA, weekly reports, named account manager, "reconciled every day") carry a `// TODO(client): confirm before launch` comment in `site.ts`. Keep the comment until the client confirms.

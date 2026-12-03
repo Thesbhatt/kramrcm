@@ -10,8 +10,8 @@ export const company = {
   name: "Kram RCM",
   tagline: "Accuracy you can count on",
   copyrightYear: 2026, // static: Cache Components disallows new Date() in prerendered pages
-  phoneDisplay: "(213) 832-7088",
-  phoneHref: "tel:+12138327088",
+  phoneDisplay: "(645) 465-0111",
+  phoneHref: "tel:+16454650111",
   email: "info@kramrcm.com", // client, Nov 12 2026
   // Business address supplied by the client (Nov 9 2026)
   addressLines: ["7901 4th St N, Ste 300", "St. Petersburg, FL 33702"],
@@ -746,7 +746,7 @@ export const contactEmails = {
     stepsTitle: "What happens next",
     sooner: "Need to talk sooner?",
     soonerBody: "Call us, or reply to this email and it comes straight to our team.",
-    callLabel: "Call", // button: "Call (213) 832-7088"
+    callLabel: "Call", // button: "Call (645) 465-0111"
     privacy: "For your privacy, please don't send patient names or other health information by email.",
     footerWhy: "You're receiving this one-time email because you requested a free practice review on our website. If that wasn't you, you can ignore it.",
   },

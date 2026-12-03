@@ -31,7 +31,7 @@ Send this list to the client. Anything unchecked stays as `TODO(client)` in `src
 ## Company
 - [x] US business address (received Nov 9 2026; shown in footer, contact page and legal pages)
 - [ ] Business hours + time zone
-- [ ] Main phone (confirm (213) 832-7088). Lead email changed to info@kramrcm.com (client, Nov 12 2026): set `CONTACT_TO_EMAIL` in production to match, and confirm the sending domain for `CONTACT_FROM_EMAIL`
+- [ ] Main phone is (645) 465-0111 (client, Dec 3 2026; done). Lead email changed to info@kramrcm.com (client, Nov 12 2026): set `CONTACT_TO_EMAIL` in production to match, and confirm the sending domain for `CONTACT_FROM_EMAIL`
 - [ ] Payers strip (home): confirm the payer list in `payers` (site.ts); payer logos in `public/payers` are public Wikimedia files, so confirm they may be used; send official artwork for Medicaid, Innovation Health, Johns Hopkins EHP and CareFirst (text fallback now)
 - [ ] Where the team works (US / offshore / mixed); how they want it described
 - [ ] Founding year, founder/leadership names, headshots (for About page)

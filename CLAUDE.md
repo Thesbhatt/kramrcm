@@ -36,7 +36,7 @@ Task shortcuts:
 - No `new Date()` / `Math.random()` in prerendered server components (use constants like `company.copyrightYear`).
 - Fonts: Space Grotesk (headlines) + Inter (everything else), both self-hosted woff2 in `src/fonts` via `next/font/local` (OFL); never `next/font/google`. No Geist on this branch.
 - WCAG 2.1 AA: visible focus rings, labels on every input, alt text, 16px+ body.
-- US English and US formats ("Orthopedics", "(213) 832-7088").
+- US English and US formats ("Orthopedics", "(645) 465-0111").
 - Never say "HIPAA certified". No Meta Pixel or ad trackers. Every form shows the "no patient information" notice.
 - Images via `next/image` (AVIF/WebP). Keep homepage first-load JS small; check `npm run build` output after big changes.
 
