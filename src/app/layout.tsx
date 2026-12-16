@@ -6,6 +6,8 @@ import { PointerGlow } from "@/components/ui/pointer-glow";
 import { siteUrl } from "@/content/site";
 import "./globals.css";
 
+const googleAdsId = "AW-866781427";
+
 // Self-hosted (src/fonts, Latin subset, both OFL): no build-time or runtime call to Google.
 const sans = localFont({
   src: "../fonts/Inter-latin-var.woff2", // Inter variable, weights 100–900
@@ -47,6 +49,13 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en" className={`${sans.variable} ${display.variable}`} data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
+        {/* Google tag for Google Ads conversion measurement (client request, Dec 16 2026). One tag per page: keep it here only. */}
+        <script async src={`https://www.googletagmanager.com/gtm.js?id=${googleAdsId}`} />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());",
+          }}
+        />
         <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
       </head>
       <body>

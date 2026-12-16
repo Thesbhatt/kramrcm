@@ -37,7 +37,7 @@ Task shortcuts:
 - Fonts: Space Grotesk (headlines) + Inter (everything else), both self-hosted woff2 in `src/fonts` via `next/font/local` (OFL); never `next/font/google`. No Geist on this branch.
 - WCAG 2.1 AA: visible focus rings, labels on every input, alt text, 16px+ body.
 - US English and US formats ("Orthopedics", "(645) 465-0111").
-- Never say "HIPAA certified". No Meta Pixel or ad trackers. Every form shows the "no patient information" notice.
+- Never say "HIPAA certified". No Meta Pixel. The only ad tag is the Google Ads tag (`AW-866781427`, client request Dec 16 2026) in `src/app/layout.tsx` `<head>`, once per page; never send form contents to it, and keep the Privacy Policy (`src/content/legal.ts`, section 6) in step with it. Every form shows the "no patient information" notice.
 - Images via `next/image` (AVIF/WebP). Keep homepage first-load JS small; check `npm run build` output after big changes.
 
 ## Commands

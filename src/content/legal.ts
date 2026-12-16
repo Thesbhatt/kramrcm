@@ -46,7 +46,7 @@ export const privacyPolicy: LegalDoc = {
   intro: "How Kram RCM collects, uses and protects information when you visit our website or contact us.",
   metaDescription:
     "Privacy Policy for Kram RCM: what we collect on kramhealthcare.com, how we use it, how we protect it, and your privacy choices under US law.",
-  updated: "November 9, 2026",
+  updated: "December 16, 2026",
   sections: [
     {
       id: "overview",
@@ -104,8 +104,9 @@ export const privacyPolicy: LegalDoc = {
       id: "cookies",
       title: "6. Cookies, analytics and tracking",
       paragraphs: [
-        "The Site uses only the cookies and storage that are needed for it to work and, if enabled, privacy-focused analytics that measure aggregate traffic. We do not use advertising pixels or third-party ad trackers, and we do not build advertising profiles.",
-        "You can control cookies through your browser settings. We honor the Global Privacy Control (GPC) browser signal as a request to opt out of any sale or sharing of personal information. Because we do not sell or share personal information for advertising, our practices are the same whether or not a signal is sent.",
+        "The Site uses the cookies and storage that are needed for it to work and, if enabled, privacy-focused analytics that measure aggregate traffic.",
+        "We advertise on Google, and the Site loads the Google tag so we can measure whether our ads lead to visits and inquiries (conversion measurement). Google may set cookies and receive technical information such as your IP address, browser and device details, the pages you view and the ad you clicked. We do not send the contents of our forms to Google, and the Site is not used to collect patient information. Google's use of this information is governed by its own privacy policy. You can manage ad personalization at adssettings.google.com and block or delete cookies through your browser settings.",
+        "We honor the Global Privacy Control (GPC) browser signal as a request to opt out of any sale or sharing of personal information. We do not sell personal information.",
       ],
     },
     {

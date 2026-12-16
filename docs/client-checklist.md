@@ -51,4 +51,5 @@ Send this list to the client. Anything unchecked stays as `TODO(client)` in `src
 - [ ] Resend account (or permission for us to create one) → `RESEND_API_KEY`
 - [ ] Where leads go: email list; CRM (HubSpot / Zoho / none)?
 - [ ] Analytics preference (we recommend Plausible or Vercel Analytics, no ad pixels)
+- [x] Google Ads tag `AW-866781427` installed site-wide (Dec 16 2026). Privacy Policy section 6 updated to disclose it: client/counsel to review. If remarketing audiences are turned on in Google Ads, revisit the "we do not share for cross-context behavioral advertising" wording (Privacy Policy sections 5 and 9).
 - [ ] Privacy Policy and Terms of Use are live as a standard US draft (`src/content/legal.ts`); their attorney must review and fill the `TODO(client)` governing-law state/county and the business address. HIPAA statement and Accessibility page are still missing
