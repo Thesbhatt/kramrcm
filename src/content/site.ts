@@ -6,6 +6,12 @@ import type { IconName } from "@/components/ui/primitives";
 // Live domain (kramhealthcare.com still serves the old WordPress site). Used for metadataBase, sitemap, robots.
 export const siteUrl = "https://www.kramrcm.com";
 
+// Google Ads account and conversion action, from Google's email to the client (Dec 2026).
+export const googleAds = {
+  id: "AW-866781427",
+  leadConversion: "AW-866781427/lp_3CLnPjs8dEPORqJ0D", // "Submit lead form (1)"
+};
+
 export const company = {
   name: "Kram RCM",
   tagline: "Accuracy you can count on",

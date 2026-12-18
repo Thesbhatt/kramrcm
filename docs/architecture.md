@@ -27,6 +27,7 @@ Read this before touching build config, motion, the contact form or anything cac
 - Templates: `src/emails/contact.ts` (table layout, inline styles, web-safe fonts, colours mirror the tokens); copy in `contactEmails` in `site.ts`. The logo is embedded inline (`src/emails/logo.ts`, PNG via Resend `content_id`), so it shows before launch and in clients that block remote images.
 - Without `RESEND_API_KEY` it logs the lead to the server console, so local dev works with no setup.
 - Env vars (`.env.example`): `RESEND_API_KEY`, `CONTACT_TO_EMAIL`, `CONTACT_FROM_EMAIL` (must be on a domain verified in Resend: `kramrcm.com`). Values are trimmed and wrapping quotes stripped, because the Vercel dashboard keeps quotes that `.env` drops (a quoted sender gets Resend 422). Server logs include Resend's error body.
+- On success the form fires the Google Ads event `conversion` (`googleAds.leadConversion` in `site.ts`), once per delivered lead; not on validation errors, failed sends or the honeypot. There is no thank-you page, so Google's event snippet must not go in a page `<head>`: it would count every visit. `gtag('set','user_data',null)` in `layout.tsx` blocks Google's automatic collection of form emails and phones.
 - UI is `src/components/sections/contact-form.tsx` (client). It is the only form on the site and must keep the "no patient information" notice.
 
 ## Images

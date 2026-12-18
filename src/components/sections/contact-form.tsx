@@ -3,7 +3,14 @@
 import Link from "next/link";
 import { useActionState, useEffect, useRef } from "react";
 import { submitContact, type ContactState } from "@/app/actions/contact";
-import { company, contact, legal } from "@/content/site";
+import { company, contact, googleAds, legal } from "@/content/site";
+
+declare global {
+  interface Window {
+    /** Defined by the Google tag in app/layout.tsx. */
+    gtag?: (...args: unknown[]) => void;
+  }
+}
 
 // The consent line links to the Privacy Policy only once that page exists (an href is set in `legal`).
 const privacyHref = legal.find((l) => l.label === "Privacy Policy")?.href ?? null;
@@ -43,6 +50,12 @@ export function ContactForm() {
     // Scroll behavior (smooth / reduced-motion) comes from the `html` rule in globals.css.
     first.scrollIntoView({ block: "center" });
     first.focus({ preventScroll: true });
+  }, [state]);
+
+  // Tell Google Ads about the lead once it is delivered. Never add form values here (see the Privacy Policy, section 6).
+  // An empty name is the honeypot's fake success: a bot, not a lead.
+  useEffect(() => {
+    if (state.status === "success" && state.name) window.gtag?.("event", "conversion", { send_to: googleAds.leadConversion });
   }, [state]);
 
   if (state.status === "success") {

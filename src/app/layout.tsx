@@ -3,10 +3,8 @@ import localFont from "next/font/local";
 import { Footer } from "@/components/site/footer";
 import { Header } from "@/components/site/header";
 import { PointerGlow } from "@/components/ui/pointer-glow";
-import { siteUrl } from "@/content/site";
+import { googleAds, siteUrl } from "@/content/site";
 import "./globals.css";
-
-const googleAdsId = "AW-866781427";
 
 // Self-hosted (src/fonts, Latin subset, both OFL): no build-time or runtime call to Google.
 const sans = localFont({
@@ -49,11 +47,14 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en" className={`${sans.variable} ${display.variable}`} data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
-        {/* Google tag for Google Ads conversion measurement (client request, Dec 16 2026). One tag per page: keep it here only. */}
-        <script async src={`https://www.googletagmanager.com/gtm.js?id=${googleAdsId}`} />
+        {/* Google tag (gtag.js) for Google Ads conversion measurement (client request, Dec 16 2026). One tag per page: keep it here only.
+            The lead conversion event fires from sections/contact-form.tsx. Automatic user-data collection is on in the Ads account, so without
+            `set user_data null` Google receives the (hashed) email typed into our form; the Privacy Policy says we don't send it. It must be
+            this `set` call: the same null inside `config` is ignored for form events (tested Dec 18 2026). */}
+        <script async src={`https://www.googletagmanager.com/gtag/js?id=${googleAds.id}`} />
         <script
           dangerouslySetInnerHTML={{
-            __html: "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());",
+            __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('set','user_data',null);gtag('config','${googleAds.id}');`,
           }}
         />
         <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
